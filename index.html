@@ -1,0 +1,984 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Padhan Dairy — Pure Cow Milk &amp; Paneer | Hemgir, Sundargarh, Odisha</title>
+<meta name="description" content="Padhan Dairy — pure, fresh cow milk and paneer from Podajhalanga, Hemgir, Sundargarh, Odisha. Order on WhatsApp. Bulk supply for retailers, hotels, restaurants & sweet shops.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Manrope:wght@400;500;600;700;800&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<style>
+/* ==========================================================
+   Padhan Dairy — Stylesheet
+   Palette: Deep Pasture Green #123D26, Fresh Green #1F7A45,
+            Milk Cream #F7F3E8, Sky Blue #1B5FA6, Ink #17251D
+   ========================================================== */
+
+:root{
+  --green-deep:#123D26;
+  --green:#1F7A45;
+  --green-light:#3FA066;
+  --blue:#1B5FA6;
+  --cream:#F7F3E8;
+  --cream-2:#FCFAF3;
+  --ink:#17251D;
+  --ink-soft:#4B5A50;
+  --white:#FFFFFF;
+  --gold:#E7B84B;
+  --radius-lg:22px;
+  --radius-md:14px;
+  --shadow:0 10px 30px rgba(18,61,38,0.08);
+  --shadow-hover:0 16px 40px rgba(18,61,38,0.14);
+}
+
+*{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{
+  font-family:'Manrope', 'Segoe UI', sans-serif;
+  background:var(--cream);
+  color:var(--ink);
+  line-height:1.5;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block;}
+a{text-decoration:none;color:inherit;}
+ul{list-style:none;}
+.container{
+  width:100%;
+  max-width:1180px;
+  margin:0 auto;
+  padding:0 24px;
+}
+.eyebrow{
+  font-family:'Caveat', cursive;
+  font-size:1.5rem;
+  color:var(--gold);
+  font-weight:600;
+}
+h1,h2,h3{
+  font-family:'Poppins', 'Segoe UI', sans-serif;
+  color:var(--green-deep);
+  line-height:1.15;
+}
+.section-tag{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:14px;
+  margin:6px 0 8px;
+}
+.section-tag span{
+  font-size:.9rem;
+}
+.section-tag .line{
+  width:46px;
+  height:2px;
+  background:var(--green-light);
+  display:block;
+}
+.section-title{
+  text-align:center;
+  font-size:2rem;
+  letter-spacing:.5px;
+  margin-bottom:6px;
+}
+.section-sub{
+  text-align:center;
+  color:var(--ink-soft);
+  max-width:520px;
+  margin:0 auto 40px;
+  font-size:.98rem;
+}
+
+/* Buttons */
+.btn{
+  display:inline-flex;
+  align-items:center;
+  gap:9px;
+  padding:13px 26px;
+  border-radius:50px;
+  font-weight:700;
+  font-size:.95rem;
+  border:none;
+  cursor:pointer;
+  transition:transform .18s ease, box-shadow .18s ease;
+}
+.btn svg{width:18px;height:18px;flex-shrink:0;}
+.btn-primary{
+  background:var(--green);
+  color:var(--white);
+  box-shadow:0 8px 20px rgba(31,122,69,.35);
+}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(31,122,69,.4);}
+.btn-blue{
+  background:var(--blue);
+  color:var(--white);
+  box-shadow:0 8px 20px rgba(27,95,166,.3);
+}
+.btn-blue:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(27,95,166,.38);}
+.btn-outline{
+  background:transparent;
+  border:2px solid var(--white);
+  color:var(--white);
+}
+.btn-block{width:100%;justify-content:center;}
+
+/* ===== Header ===== */
+header{
+  position:sticky;top:0;z-index:100;
+  background:var(--cream-2);
+  border-bottom:1px solid rgba(18,61,38,.08);
+}
+.nav-wrap{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:14px 24px;
+  gap:20px;
+}
+.logo-badge{
+  background:var(--green-deep);
+  border-radius:50px;
+  padding:8px 22px;
+  display:flex;
+  align-items:center;
+  gap:10px;
+}
+.logo-badge .brand{color:var(--cream);}
+.logo-badge .brand-name{
+  font-family:'Poppins',sans-serif;
+  font-weight:700;
+  font-size:1.15rem;
+  letter-spacing:.5px;
+  display:block;
+}
+.logo-badge .brand-sub{
+  font-size:.62rem;
+  letter-spacing:4px;
+  opacity:.85;
+  display:block;
+}
+nav.main-nav ul{
+  display:flex;
+  gap:30px;
+  font-weight:600;
+  font-size:.95rem;
+}
+nav.main-nav a{
+  position:relative;
+  padding:6px 0;
+  transition:color .15s;
+}
+nav.main-nav a:hover{color:var(--green);}
+.header-contact{
+  text-align:right;
+  font-size:.85rem;
+}
+.header-contact .phone{
+  font-weight:700;
+  color:var(--green-deep);
+  display:flex;
+  align-items:center;
+  gap:6px;
+  justify-content:flex-end;
+}
+.header-contact .addr{
+  color:var(--ink-soft);
+  display:flex;
+  align-items:center;
+  gap:5px;
+  justify-content:flex-end;
+  margin-top:3px;
+}
+.menu-toggle{display:none;background:none;border:none;font-size:1.6rem;color:var(--green-deep);cursor:pointer;}
+
+/* ===== Hero ===== */
+.hero{
+  position:relative;
+  background:
+    radial-gradient(ellipse at 15% 20%, rgba(63,160,102,.18), transparent 55%),
+    linear-gradient(180deg, #EAF3E9 0%, #F7F3E8 55%);
+  overflow:hidden;
+  padding:70px 0 40px;
+}
+.hero-grid{
+  display:grid;
+  grid-template-columns:1.05fr .95fr;
+  gap:40px;
+  align-items:center;
+}
+.hero-badge{
+  position:absolute;
+  top:70px;right:6%;
+  width:118px;height:118px;
+  border-radius:50%;
+  background:var(--white);
+  border:2px dashed var(--green-light);
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  box-shadow:var(--shadow);
+  font-family:'Poppins',sans-serif;
+}
+.hero-badge .top{font-size:.62rem;font-weight:700;color:var(--green-deep);letter-spacing:1px;}
+.hero-badge .pct{font-size:1.6rem;font-weight:800;color:var(--green);line-height:1;}
+.hero-badge .bot{font-size:.58rem;color:var(--ink-soft);}
+.hero h1{
+  font-size:3.4rem;
+  font-weight:800;
+  margin:6px 0 6px;
+}
+.hero h1 .accent{color:var(--blue);}
+.hero .tagline{
+  font-size:1.15rem;
+  color:var(--ink-soft);
+  font-weight:600;
+  margin-bottom:26px;
+  letter-spacing:.3px;
+}
+.hero-actions{display:flex;gap:16px;flex-wrap:wrap;}
+.hero-visual{
+  position:relative;
+  display:flex;
+  justify-content:center;
+  align-items:flex-end;
+  min-height:420px;
+}
+.milk-splash{
+  position:absolute;bottom:-10px;left:-10%;
+  width:60%;opacity:.9;
+  z-index:1;
+}
+.cow-art{
+  position:absolute;
+  left:-6%;bottom:6%;
+  width:280px;
+  z-index:2;
+  filter:drop-shadow(0 18px 20px rgba(18,61,38,.18));
+}
+.product-cluster{
+  position:relative;
+  z-index:3;
+  display:flex;
+  align-items:flex-end;
+  gap:14px;
+  margin-left:auto;
+}
+.pouch{
+  border-radius:16px 16px 8px 8px;
+  box-shadow:var(--shadow);
+  position:relative;
+  overflow:hidden;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:flex-end;
+  padding:10px 8px 12px;
+  text-align:center;
+}
+.pouch .price-chip{
+  position:absolute;top:8px;right:8px;
+  background:var(--gold);color:var(--green-deep);
+  font-weight:800;font-size:.62rem;
+  border-radius:6px;padding:2px 6px;
+}
+.pouch .p-brand{
+  font-family:'Poppins',sans-serif;font-weight:700;font-size:.72rem;color:var(--white);
+}
+.pouch .p-sub{font-size:.55rem;color:rgba(255,255,255,.85);letter-spacing:1px;margin-top:1px;}
+.pouch.small{width:78px;height:150px;background:linear-gradient(160deg,var(--green) 0%, var(--green-deep) 100%);}
+.pouch.small.blue{background:linear-gradient(160deg,#2A78C4 0%, var(--blue) 100%);}
+.pouch.large{width:150px;height:270px;background:linear-gradient(165deg,#3FA066 0%, var(--green-deep) 100%);}
+.pouch.large .p-brand{font-size:1.05rem;}
+.pouch-illustration{
+  width:100%;height:46%;
+  background:linear-gradient(180deg, rgba(255,255,255,.94), rgba(255,255,255,.7));
+  border-radius:8px;margin-top:6px;
+  display:flex;align-items:center;justify-content:center;
+}
+.carton{
+  width:110px;
+  background:linear-gradient(165deg,#fff 0%, #EAF3E9 100%);
+  border-radius:6px 6px 3px 3px;
+  box-shadow:var(--shadow);
+  position:relative;
+  padding:8px 8px 10px;
+  text-align:center;
+  align-self:flex-end;
+  margin-bottom:60px;
+  border:1px solid rgba(18,61,38,.08);
+}
+.carton::before{
+  content:"";
+  position:absolute;top:-14px;left:50%;
+  transform:translateX(-50%);
+  width:0;height:0;
+  border-left:24px solid transparent;
+  border-right:24px solid transparent;
+  border-bottom:16px solid #fff;
+}
+.carton .p-brand{font-family:'Poppins',sans-serif;font-weight:700;font-size:.8rem;color:var(--green-deep);}
+.carton .p-sub{font-size:.58rem;color:var(--ink-soft);letter-spacing:.5px;margin-top:2px;}
+.carton .carton-band{
+  margin-top:8px;height:60px;border-radius:4px;
+  background:linear-gradient(180deg,var(--blue),#123d63);
+  display:flex;align-items:center;justify-content:center;
+}
+.carton .carton-band span{color:#fff;font-size:.6rem;font-weight:700;letter-spacing:.5px;}
+
+/* Feature bar */
+.feature-bar{
+  background:var(--white);
+  border-radius:var(--radius-lg);
+  box-shadow:var(--shadow);
+  margin-top:34px;
+  padding:26px 30px;
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:20px;
+}
+.feature-item{
+  display:flex;
+  align-items:center;
+  gap:14px;
+}
+.feature-item .icon{
+  width:46px;height:46px;
+  border-radius:50%;
+  background:var(--cream);
+  display:flex;align-items:center;justify-content:center;
+  flex-shrink:0;
+  color:var(--green);
+}
+.feature-item .icon svg{width:22px;height:22px;}
+.feature-item strong{
+  display:block;font-size:.92rem;color:var(--green-deep);
+}
+.feature-item span{font-size:.82rem;color:var(--ink-soft);}
+
+/* ===== Products ===== */
+.products{padding:80px 0 50px;}
+.cow-divider{width:26px;opacity:.7;}
+.product-grid{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:24px;
+}
+.product-card{
+  background:var(--white);
+  border-radius:var(--radius-lg);
+  padding:22px 20px 24px;
+  box-shadow:var(--shadow);
+  text-align:center;
+  transition:transform .2s ease, box-shadow .2s ease;
+  display:flex;
+  flex-direction:column;
+}
+.product-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);}
+.product-card .price-tag{
+  font-weight:800;font-size:1.05rem;margin-bottom:14px;
+}
+.price-tag.green{color:var(--green);}
+.price-tag.blue{color:var(--blue);}
+.product-thumb{
+  height:190px;
+  border-radius:14px;
+  margin-bottom:16px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  position:relative;
+  overflow:hidden;
+}
+.product-thumb.pouch-thumb{background:linear-gradient(160deg,var(--green) 0%, var(--green-deep) 100%);}
+.product-thumb.pouch-thumb.blue{background:linear-gradient(160deg,#2A78C4 0%, var(--blue) 100%);}
+.product-thumb.carton-thumb{background:linear-gradient(160deg,#EAF3E9 0%, #fff 100%);border:1px solid rgba(18,61,38,.08);}
+.product-thumb.jumbo-thumb{background:linear-gradient(160deg,#3FA066 0%, var(--green-deep) 100%);}
+.thumb-label{
+  color:#fff;text-align:center;
+}
+.thumb-label .tl-brand{font-family:'Poppins',sans-serif;font-weight:700;font-size:1rem;}
+.thumb-label .tl-sub{font-size:.62rem;letter-spacing:2px;margin-top:3px;opacity:.9;}
+.carton-thumb .thumb-label{color:var(--green-deep);}
+.milk-drop-icon{width:34px;height:34px;margin:10px auto 0;opacity:.9;}
+.product-card h3{font-size:1.02rem;margin-bottom:4px;}
+.product-card .desc{
+  font-size:.78rem;color:var(--ink-soft);letter-spacing:.5px;font-weight:600;
+  margin-bottom:2px;
+}
+.product-card .vol{font-size:.85rem;color:var(--ink-soft);margin-bottom:16px;}
+.product-card .btn{margin-top:auto;justify-content:center;font-size:.85rem;padding:11px 18px;}
+
+/* ===== Paneer section ===== */
+.paneer-section{
+  padding:40px 0 80px;
+}
+.paneer-grid{
+  display:grid;
+  grid-template-columns:.85fr 1fr 1fr;
+  gap:0;
+  border-radius:var(--radius-lg);
+  overflow:hidden;
+  box-shadow:var(--shadow);
+}
+.paneer-intro{
+  background:linear-gradient(160deg,var(--green-deep) 0%, #0C2A19 100%);
+  color:var(--cream);
+  padding:44px 36px;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  gap:14px;
+}
+.paneer-intro h2{color:var(--cream);font-size:1.7rem;}
+.paneer-intro p{color:rgba(247,243,232,.8);font-size:.92rem;line-height:1.6;}
+.paneer-image{
+  background:linear-gradient(160deg,#EAF3E9,#fff);
+  display:flex;align-items:center;justify-content:center;
+  padding:30px;
+}
+.paneer-block-art{
+  width:80%;
+  aspect-ratio:1/.8;
+  background:repeating-linear-gradient(90deg,#FFFDF6 0 34px, #F3ECD8 34px 36px),
+             repeating-linear-gradient(0deg,#FFFDF6 0 34px, #F3ECD8 34px 36px);
+  border-radius:10px;
+  box-shadow:inset 0 0 0 2px rgba(0,0,0,.04), 0 12px 24px rgba(0,0,0,.08);
+}
+.paneer-details{
+  background:var(--white);
+  padding:36px 32px;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+}
+.paneer-details h4{font-size:1rem;margin-bottom:16px;color:var(--green-deep);}
+.spec-row{
+  display:flex;
+  justify-content:space-between;
+  padding:9px 0;
+  border-bottom:1px solid rgba(18,61,38,.08);
+  font-size:.86rem;
+}
+.spec-row span:first-child{color:var(--ink-soft);}
+.spec-row span:last-child{font-weight:600;text-align:right;}
+.veg-badge{
+  display:inline-flex;align-items:center;gap:6px;
+  margin-top:14px;font-size:.85rem;font-weight:700;color:var(--green-deep);
+}
+.veg-badge i{
+  width:16px;height:16px;border:2px solid var(--green);border-radius:3px;
+  display:inline-flex;align-items:center;justify-content:center;
+}
+.veg-badge i::after{content:"";width:8px;height:8px;border-radius:50%;background:var(--green);}
+.fssai-note{
+  margin-top:16px;font-size:.75rem;color:var(--ink-soft);
+  border-top:1px dashed rgba(18,61,38,.15);padding-top:12px;
+}
+
+/* ===== Retailers ===== */
+.retailers{
+  background:linear-gradient(160deg,var(--green-deep) 0%, #0C2A19 100%);
+  color:var(--cream);
+  padding:64px 0;
+}
+.retailers-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:50px;
+  align-items:center;
+}
+.retailers h2{color:var(--cream);font-size:2rem;text-align:left;margin-bottom:8px;}
+.retailers > .container > p.lead{color:rgba(247,243,232,.75);max-width:560px;margin-bottom:34px;}
+.retail-points{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:22px;
+  margin-top:10px;
+}
+.retail-point{text-align:center;}
+.retail-point .icon{
+  width:52px;height:52px;border-radius:14px;
+  background:rgba(247,243,232,.08);
+  display:flex;align-items:center;justify-content:center;
+  margin:0 auto 10px;
+  color:var(--gold);
+}
+.retail-point .icon svg{width:24px;height:24px;}
+.retail-point strong{display:block;font-size:.85rem;font-weight:700;}
+.retail-visual{
+  border-radius:var(--radius-lg);
+  overflow:hidden;
+  aspect-ratio:16/11;
+  background:
+    linear-gradient(0deg, rgba(12,42,25,.55), rgba(12,42,25,.1)),
+    radial-gradient(circle at 30% 30%, #E7D9B2, #C9B37E 60%, #8a6b3f 100%);
+  position:relative;
+}
+.retail-visual .jars{
+  position:absolute;bottom:16px;left:0;right:0;
+  display:flex;justify-content:center;gap:14px;
+}
+.retail-visual .jar{
+  width:34px;height:70px;background:rgba(255,255,255,.65);
+  border-radius:6px 6px 10px 10px;
+  box-shadow:0 8px 16px rgba(0,0,0,.15);
+}
+.retail-visual .churn{
+  width:70px;height:100px;
+  background:linear-gradient(180deg,#cfd6da,#9aa4aa);
+  border-radius:30px 30px 10px 10px;
+  position:absolute;bottom:16px;left:22%;
+  box-shadow:0 10px 20px rgba(0,0,0,.2);
+}
+
+/* ===== Footer ===== */
+footer{
+  background:var(--green-deep);
+  color:var(--cream);
+  padding-top:60px;
+}
+.footer-grid{
+  display:grid;
+  grid-template-columns:1.1fr .8fr .9fr 1fr;
+  gap:40px;
+  padding-bottom:40px;
+  border-bottom:1px solid rgba(247,243,232,.12);
+}
+.footer-grid h5{
+  font-family:'Poppins',sans-serif;
+  font-size:.95rem;
+  letter-spacing:1px;
+  margin-bottom:18px;
+  color:var(--gold);
+}
+.footer-grid li, .footer-grid p{
+  font-size:.88rem;
+  color:rgba(247,243,232,.8);
+  margin-bottom:10px;
+  display:flex;
+  align-items:center;
+  gap:8px;
+}
+.footer-grid a:hover{color:var(--white);}
+.footer-grid svg{width:15px;height:15px;flex-shrink:0;}
+.maps-btn{
+  display:inline-flex;align-items:center;gap:8px;
+  border:1px solid rgba(247,243,232,.3);
+  border-radius:50px;padding:9px 18px;
+  font-size:.82rem;font-weight:600;
+  margin-top:4px;
+  transition:background .15s;
+}
+.maps-btn:hover{background:rgba(247,243,232,.08);}
+.footer-brand{text-align:right;}
+.footer-brand .fb-name{font-family:'Poppins',sans-serif;font-weight:800;font-size:1.5rem;color:var(--cream);}
+.footer-brand .fb-tag{font-size:.82rem;color:rgba(247,243,232,.65);margin-top:8px;}
+.footer-bottom{
+  text-align:center;
+  padding:20px 0;
+  font-size:.78rem;
+  color:rgba(247,243,232,.55);
+}
+
+/* Floating WhatsApp */
+.float-whatsapp{
+  position:fixed;bottom:24px;right:24px;z-index:200;
+  width:58px;height:58px;border-radius:50%;
+  background:#25D366;
+  display:flex;align-items:center;justify-content:center;
+  box-shadow:0 10px 24px rgba(37,211,102,.45);
+  transition:transform .2s;
+}
+.float-whatsapp:hover{transform:scale(1.08);}
+.float-whatsapp svg{width:28px;height:28px;fill:#fff;}
+
+/* ===== Responsive ===== */
+@media (max-width:980px){
+  nav.main-nav{display:none;}
+  .header-contact{display:none;}
+  .menu-toggle{display:block;}
+  .hero-grid{grid-template-columns:1fr;}
+  .hero h1{font-size:2.5rem;}
+  .hero-visual{min-height:320px;}
+  .feature-bar{grid-template-columns:repeat(2,1fr);}
+  .product-grid{grid-template-columns:repeat(2,1fr);}
+  .paneer-grid{grid-template-columns:1fr;}
+  .paneer-image{order:-1;padding:20px 30px;}
+  .retailers-grid{grid-template-columns:1fr;}
+  .retail-points{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .footer-brand{text-align:left;grid-column:1/-1;}
+}
+@media (max-width:560px){
+  .product-grid{grid-template-columns:1fr;}
+  .feature-bar{grid-template-columns:1fr;}
+  .hero h1{font-size:2rem;}
+  .hero-badge{width:88px;height:88px;top:20px;right:16px;}
+  .hero-badge .pct{font-size:1.1rem;}
+  .retail-points{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+}
+
+</style>
+</head>
+<body>
+
+<!-- ===== Header ===== -->
+<header>
+  <div class="nav-wrap container">
+    <a href="#home" class="logo-badge">
+      <span class="brand">
+        <span class="brand-name">Padhan</span>
+        <span class="brand-sub">DAIRY</span>
+      </span>
+    </a>
+
+    <nav class="main-nav">
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#products">Our Products</a></li>
+        <li><a href="#retailers">For Retailers</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="header-contact">
+      <div class="phone">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="15" height="15"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        <a href="tel:+916372825362">+91 63728 25362</a>
+      </div>
+      <div class="addr">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="13" height="13"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        Podajhalanga, Hemgir, Sundargarh
+      </div>
+    </div>
+
+    <button class="menu-toggle" aria-label="Menu">&#9776;</button>
+  </div>
+</header>
+
+<!-- ===== Hero ===== -->
+<section class="hero" id="home">
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow">Pure by Nature</p>
+      <h1>PADHAN<br><span class="accent">DAIRY</span></h1>
+      <p class="tagline">Pure. Fresh. Trusted.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" target="_blank" rel="noopener"
+           href="https://wa.me/916372825362?text=Hi%20Padhan%20Dairy%2C%20I%20want%20to%20enquire%20about%20your%20milk%20products.">
+          <svg viewBox="0 0 32 32" fill="currentColor"><path d="M16.001 3C9.11 3 3.51 8.6 3.51 15.49c0 2.36.64 4.58 1.85 6.5L3 29l7.2-2.32a12.44 12.44 0 0 0 5.8 1.44h.01c6.89 0 12.49-5.6 12.49-12.49C28.5 8.6 22.9 3 16.001 3zm0 22.86h-.01c-1.85 0-3.66-.5-5.24-1.44l-.38-.22-4.27 1.38 1.4-4.16-.24-.4a10.34 10.34 0 0 1-1.6-5.53c0-5.75 4.68-10.43 10.44-10.43 2.79 0 5.41 1.09 7.38 3.06a10.36 10.36 0 0 1 3.06 7.38c0 5.75-4.69 10.44-10.44 10.44zm5.72-7.82c-.31-.16-1.85-.91-2.14-1.02-.29-.1-.5-.16-.71.16-.21.31-.81 1.02-1 1.23-.18.21-.37.23-.68.08-.31-.16-1.32-.49-2.51-1.56-.93-.83-1.56-1.85-1.74-2.16-.18-.31-.02-.48.14-.63.14-.14.31-.37.47-.55.16-.18.21-.31.31-.52.1-.21.05-.39-.03-.55-.08-.16-.71-1.71-.97-2.34-.26-.62-.52-.54-.71-.55-.18-.01-.39-.01-.6-.01s-.55.08-.84.39c-.29.31-1.1 1.08-1.1 2.63s1.13 3.05 1.29 3.26c.16.21 2.22 3.39 5.38 4.75.75.32 1.34.51 1.8.66.76.24 1.44.21 1.99.13.61-.09 1.85-.75 2.11-1.48.26-.73.26-1.36.18-1.49-.08-.13-.29-.21-.6-.37z"/></svg>
+          Order / Enquiry on WhatsApp
+        </a>
+      </div>
+    </div>
+
+    <div class="hero-visual" aria-hidden="true">
+      <svg class="milk-splash" viewBox="0 0 400 220" xmlns="http://www.w3.org/2000/svg">
+        <path fill="#ffffff" opacity=".9" d="M0 160c40-30 60 30 100 10 30-16 20-60 60-60 35 0 30 45 65 40 30-4 30-40 60-35 25 4 20 35 45 30 20-4 25-25 40-20v75H0z"/>
+        <circle cx="50" cy="120" r="10" fill="#fff" opacity=".85"/>
+        <circle cx="90" cy="90" r="6" fill="#fff" opacity=".7"/>
+        <circle cx="140" cy="70" r="8" fill="#fff" opacity=".8"/>
+      </svg>
+
+      <svg class="cow-art" viewBox="0 0 200 180" xmlns="http://www.w3.org/2000/svg">
+        <ellipse cx="100" cy="150" rx="70" ry="18" fill="#123D26" opacity=".08"/>
+        <path d="M50 70c-10-20 0-40 25-42 8-14 24-18 35-8 18-6 38 4 40 24 14 4 20 22 8 34-2 20-18 34-38 34H82c-22 0-36-16-32-42z" fill="#F7F3E8" stroke="#17251D" stroke-width="3"/>
+        <path d="M70 62c-8 6-18 4-20-6M130 62c8 6 18 4 20-6" stroke="#17251D" stroke-width="3" fill="none" stroke-linecap="round"/>
+        <circle cx="80" cy="80" r="18" fill="#17251D"/>
+        <circle cx="120" cy="72" r="12" fill="#17251D"/>
+        <ellipse cx="100" cy="108" rx="20" ry="14" fill="#F4A6A6"/>
+        <circle cx="92" cy="106" r="3" fill="#123D26"/>
+        <circle cx="108" cy="106" r="3" fill="#123D26"/>
+        <circle cx="70" cy="92" r="7" fill="#17251D"/>
+        <circle cx="130" cy="92" r="7" fill="#17251D"/>
+      </svg>
+
+      <div class="product-cluster">
+        <div class="carton">
+          <div class="p-brand">Padhan</div>
+          <div class="p-sub">DAIRY</div>
+          <div class="carton-band"><span>FRESH & PURE<br>COW MILK</span></div>
+        </div>
+        <div class="pouch large">
+          <div class="price-chip">1 L</div>
+          <div class="p-brand">Padhan</div>
+          <div class="p-sub">DAIRY</div>
+          <div class="pouch-illustration">
+            <svg viewBox="0 0 40 30" width="60"><path d="M2 20c6-8 8 6 14 2s6-14 12-10 6 12 10 6v10H2z" fill="#1F7A45" opacity=".6"/></svg>
+          </div>
+        </div>
+        <div class="pouch small">
+          <div class="price-chip">₹10</div>
+          <div class="p-brand">Padhan</div>
+          <div class="p-sub">TONED</div>
+        </div>
+        <div class="pouch small blue">
+          <div class="price-chip">₹20</div>
+          <div class="p-brand">Padhan</div>
+          <div class="p-sub">TONED</div>
+        </div>
+      </div>
+
+      <div class="hero-badge">
+        <span class="top">PURE MILK</span>
+        <span class="pct">100%</span>
+        <span class="bot">NO ADDITIVES</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Feature bar -->
+  <div class="container">
+    <div class="feature-bar">
+      <div class="feature-item">
+        <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2s7 8 7 13a7 7 0 0 1-14 0c0-5 7-13 7-13z"/></svg></span>
+        <div><strong>Pure Cow Milk</strong><span>No Additives</span></div>
+      </div>
+      <div class="feature-item">
+        <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M4 7l16 10M20 7L4 17"/></svg></span>
+        <div><strong>Hygienically</strong><span>Processed</span></div>
+      </div>
+      <div class="feature-item">
+        <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22c6-4 8-9 8-14a8 8 0 0 0-16 0c0 5 2 10 8 14z"/></svg></span>
+        <div><strong>Fresh & Natural</strong><span>Goodness</span></div>
+      </div>
+      <div class="feature-item">
+        <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="8" r="3"/><path d="M2 21c0-4 3-7 7-7s7 3 7 7"/><circle cx="18" cy="9" r="2.5"/><path d="M15 21c.3-3 2-5 4.5-5s4 2 4.5 5"/></svg></span>
+        <div><strong>Trusted by Local</strong><span>Families</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Products ===== -->
+<section class="products" id="products">
+  <div class="container">
+    <div class="section-tag"><span class="line"></span><span>🐄</span><span class="line"></span></div>
+    <h2 class="section-title">OUR PRODUCTS</h2>
+    <p class="section-sub">Farm-fresh milk packed daily, straight from Podajhalanga to your doorstep.</p>
+
+    <div class="product-grid">
+
+      <!-- ₹10 Milk -->
+      <div class="product-card">
+        <div class="price-tag green">₹10 MILK</div>
+        <div class="product-thumb pouch-thumb">
+          <div class="thumb-label"><div class="tl-brand">Padhan</div><div class="tl-sub">TONED MILK</div></div>
+        </div>
+        <h3>Toned Milk</h3>
+        <p class="desc">PURE · FRESH · HEALTHY</p>
+        <p class="vol">200 ml</p>
+        <a class="btn btn-primary" target="_blank" rel="noopener"
+           href="https://wa.me/916372825362?text=Hi%2C%20I%20want%20to%20order%20%E2%82%B910%20Padhan%20Dairy%20Toned%20Milk%20(200ml).">
+          <svg viewBox="0 0 32 32" fill="currentColor"><path d="M16.001 3C9.11 3 3.51 8.6 3.51 15.49c0 2.36.64 4.58 1.85 6.5L3 29l7.2-2.32a12.44 12.44 0 0 0 5.8 1.44h.01c6.89 0 12.49-5.6 12.49-12.49C28.5 8.6 22.9 3 16.001 3z"/></svg>
+          Order on WhatsApp
+        </a>
+      </div>
+
+      <!-- ₹20 Milk -->
+      <div class="product-card">
+        <div class="price-tag blue">₹20 MILK</div>
+        <div class="product-thumb pouch-thumb blue">
+          <div class="thumb-label"><div class="tl-brand">Padhan</div><div class="tl-sub">TONED MILK</div></div>
+        </div>
+        <h3>Toned Milk</h3>
+        <p class="desc">PURE · FRESH · HEALTHY</p>
+        <p class="vol">500 ml</p>
+        <a class="btn btn-blue" target="_blank" rel="noopener"
+           href="https://wa.me/916372825362?text=Hi%2C%20I%20want%20to%20order%20%E2%82%B920%20Padhan%20Dairy%20Toned%20Milk%20(500ml).">
+          <svg viewBox="0 0 32 32" fill="currentColor"><path d="M16.001 3C9.11 3 3.51 8.6 3.51 15.49c0 2.36.64 4.58 1.85 6.5L3 29l7.2-2.32a12.44 12.44 0 0 0 5.8 1.44h.01c6.89 0 12.49-5.6 12.49-12.49C28.5 8.6 22.9 3 16.001 3z"/></svg>
+          Order on WhatsApp
+        </a>
+      </div>
+
+      <!-- 1 Litre Milk -->
+      <div class="product-card">
+        <div class="price-tag blue">1 LITRE MILK</div>
+        <div class="product-thumb carton-thumb">
+          <div class="thumb-label"><div class="tl-brand">Padhan</div><div class="tl-sub">FRESH &amp; PURE COW MILK</div></div>
+        </div>
+        <h3>Cow Milk</h3>
+        <p class="desc">FRESH · PURE · NUTRITIOUS</p>
+        <p class="vol">1 Litre</p>
+        <a class="btn btn-blue" target="_blank" rel="noopener"
+           href="https://wa.me/916372825362?text=Hi%2C%20I%20want%20to%20order%20Padhan%20Dairy%20Cow%20Milk%20(1%20Litre).">
+          <svg viewBox="0 0 32 32" fill="currentColor"><path d="M16.001 3C9.11 3 3.51 8.6 3.51 15.49c0 2.36.64 4.58 1.85 6.5L3 29l7.2-2.32a12.44 12.44 0 0 0 5.8 1.44h.01c6.89 0 12.49-5.6 12.49-12.49C28.5 8.6 22.9 3 16.001 3z"/></svg>
+          Order on WhatsApp
+        </a>
+      </div>
+
+      <!-- 5 Litre Milk -->
+      <div class="product-card">
+        <div class="price-tag green">5 LITRE MILK</div>
+        <div class="product-thumb jumbo-thumb">
+          <div class="thumb-label"><div class="tl-brand">Padhan</div><div class="tl-sub">FRESH &amp; PURE COW MILK</div></div>
+        </div>
+        <h3>Cow Milk</h3>
+        <p class="desc">FRESH · PURE · NUTRITIOUS</p>
+        <p class="vol">5 Litre</p>
+        <a class="btn btn-primary" target="_blank" rel="noopener"
+           href="https://wa.me/916372825362?text=Hi%2C%20I%20want%20to%20order%20Padhan%20Dairy%20Cow%20Milk%20(5%20Litre).">
+          <svg viewBox="0 0 32 32" fill="currentColor"><path d="M16.001 3C9.11 3 3.51 8.6 3.51 15.49c0 2.36.64 4.58 1.85 6.5L3 29l7.2-2.32a12.44 12.44 0 0 0 5.8 1.44h.01c6.89 0 12.49-5.6 12.49-12.49C28.5 8.6 22.9 3 16.001 3z"/></svg>
+          Order on WhatsApp
+        </a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== Paneer ===== -->
+<section class="paneer-section" id="about">
+  <div class="container">
+    <div class="paneer-grid">
+      <div class="paneer-intro">
+        <h2>Padhan Dairy<br>Fresh Paneer</h2>
+        <p>Soft, fresh &amp; 100% vegetarian — made from pure cow milk.</p>
+        <a class="btn btn-primary" target="_blank" rel="noopener"
+           href="https://wa.me/916372825362?text=Hi%2C%20I%20want%20to%20order%20Padhan%20Dairy%20Fresh%20Paneer.">
+          <svg viewBox="0 0 32 32" fill="currentColor"><path d="M16.001 3C9.11 3 3.51 8.6 3.51 15.49c0 2.36.64 4.58 1.85 6.5L3 29l7.2-2.32a12.44 12.44 0 0 0 5.8 1.44h.01c6.89 0 12.49-5.6 12.49-12.49C28.5 8.6 22.9 3 16.001 3z"/></svg>
+          Order on WhatsApp
+        </a>
+      </div>
+      <div class="paneer-image">
+        <div class="paneer-block-art" aria-hidden="true"></div>
+      </div>
+      <div class="paneer-details">
+        <h4>PADHAN DAIRY — FRESH PANEER</h4>
+        <div class="spec-row"><span>Net Weight</span><span>200 g</span></div>
+        <div class="spec-row"><span>Ingredients</span><span>Cow Milk, Citric Acid</span></div>
+        <div class="spec-row"><span>Storage</span><span>Keep Refrigerated (0°C – 4°C)</span></div>
+        <div class="spec-row"><span>Best Before</span><span>7 Days from Packing</span></div>
+        <div class="veg-badge"><i></i> 100% Vegetarian</div>
+        <p class="fssai-note">FSSAI License No.: <em>to be added</em></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Retailers ===== -->
+<section class="retailers" id="retailers">
+  <div class="container">
+    <div class="retailers-grid">
+      <div>
+        <h2>For Retailers &amp; Shops</h2>
+        <p class="lead">Bulk supply available for shops, hotels, restaurants, tea stalls, sweet shops &amp; more across Sundargarh district.</p>
+        <div class="retail-points">
+          <div class="retail-point">
+            <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="7" width="15" height="10" rx="1"/><path d="M16 10h3l3 3v4h-6z"/><circle cx="6" cy="19" r="1.6"/><circle cx="18" cy="19" r="1.6"/></svg></span>
+            <strong>Regular Supply<br>Bulk Orders</strong>
+          </div>
+          <div class="retail-point">
+            <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></span>
+            <strong>Best Wholesale<br>Pricing</strong>
+          </div>
+          <div class="retail-point">
+            <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 8l-9-5-9 5 9 5 9-5z"/><path d="M3 8v8l9 5 9-5V8"/><path d="M12 13v8"/></svg></span>
+            <strong>Fresh &amp; Safe<br>Packaging</strong>
+          </div>
+          <div class="retail-point">
+            <span class="icon"><svg viewBox="0 0 32 32" fill="currentColor"><path d="M16.001 3C9.11 3 3.51 8.6 3.51 15.49c0 2.36.64 4.58 1.85 6.5L3 29l7.2-2.32a12.44 12.44 0 0 0 5.8 1.44h.01c6.89 0 12.49-5.6 12.49-12.49C28.5 8.6 22.9 3 16.001 3z"/></svg></span>
+            <strong>Order / Enquiry<br>on WhatsApp</strong>
+          </div>
+        </div>
+      </div>
+      <div class="retail-visual" aria-hidden="true">
+        <div class="churn"></div>
+        <div class="jars">
+          <div class="jar"></div><div class="jar"></div><div class="jar"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Footer ===== -->
+<footer id="contact">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h5>CONTACT US</h5>
+        <ul>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <a href="tel:+916372825362">+91 63728 25362</a>
+          </li>
+          <li>
+            <svg viewBox="0 0 32 32" fill="currentColor"><path d="M16.001 3C9.11 3 3.51 8.6 3.51 15.49c0 2.36.64 4.58 1.85 6.5L3 29l7.2-2.32a12.44 12.44 0 0 0 5.8 1.44h.01c6.89 0 12.49-5.6 12.49-12.49C28.5 8.6 22.9 3 16.001 3z"/></svg>
+            <a href="https://wa.me/916372825362" target="_blank" rel="noopener">+91 63728 25362 (WhatsApp)</a>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Village Podajhalanga, Hemgir, Sundargarh, Odisha – 770024
+          </li>
+        </ul>
+      </div>
+      <div>
+        <h5>QUICK LINKS</h5>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#products">Our Products</a></li>
+          <li><a href="#retailers">For Retailers</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>FIND US</h5>
+        <a class="maps-btn" target="_blank" rel="noopener"
+           href="https://www.google.com/maps/search/?api=1&query=Padhan+Dairy+Podajhalanga+Hemgir+Sundargarh+Odisha+770024">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          Open in Google Maps
+        </a>
+      </div>
+      <div class="footer-brand">
+        <div class="fb-name">Padhan Dairy</div>
+        <div class="fb-tag">Pure by Nature.<br>Trusted for Generations.</div>
+      </div>
+    </div>
+    <div class="footer-bottom">© <span id="year"></span> Padhan Dairy. All Rights Reserved.</div>
+  </div>
+</footer>
+
+<a class="float-whatsapp" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"
+   href="https://wa.me/916372825362?text=Hi%20Padhan%20Dairy%2C%20I%20want%20to%20enquire%20about%20your%20products.">
+  <svg viewBox="0 0 32 32"><path d="M16.001 3C9.11 3 3.51 8.6 3.51 15.49c0 2.36.64 4.58 1.85 6.5L3 29l7.2-2.32a12.44 12.44 0 0 0 5.8 1.44h.01c6.89 0 12.49-5.6 12.49-12.49C28.5 8.6 22.9 3 16.001 3zm0 22.86h-.01c-1.85 0-3.66-.5-5.24-1.44l-.38-.22-4.27 1.38 1.4-4.16-.24-.4a10.34 10.34 0 0 1-1.6-5.53c0-5.75 4.68-10.43 10.44-10.43 2.79 0 5.41 1.09 7.38 3.06a10.36 10.36 0 0 1 3.06 7.38c0 5.75-4.69 10.44-10.44 10.44zm5.72-7.82c-.31-.16-1.85-.91-2.14-1.02-.29-.1-.5-.16-.71.16-.21.31-.81 1.02-1 1.23-.18.21-.37.23-.68.08-.31-.16-1.32-.49-2.51-1.56-.93-.83-1.56-1.85-1.74-2.16-.18-.31-.02-.48.14-.63.14-.14.31-.37.47-.55.16-.18.21-.31.31-.52.1-.21.05-.39-.03-.55-.08-.16-.71-1.71-.97-2.34-.26-.62-.52-.54-.71-.55-.18-.01-.39-.01-.6-.01s-.55.08-.84.39c-.29.31-1.1 1.08-1.1 2.63s1.13 3.05 1.29 3.26c.16.21 2.22 3.39 5.38 4.75.75.32 1.34.51 1.8.66.76.24 1.44.21 1.99.13.61-.09 1.85-.75 2.11-1.48.26-.73.26-1.36.18-1.49-.08-.13-.29-.21-.6-.37z"/></svg>
+</a>
+
+<script>
+// Padhan Dairy — small interactions
+
+document.getElementById('year').textContent = new Date().getFullYear();
+
+// Mobile menu toggle: reveal nav links in-place on small screens
+const toggle = document.querySelector('.menu-toggle');
+const nav = document.querySelector('.main-nav');
+
+if (toggle && nav) {
+  toggle.addEventListener('click', () => {
+    const isOpen = nav.style.display === 'block';
+    nav.style.display = isOpen ? 'none' : 'block';
+    nav.style.position = 'absolute';
+    nav.style.top = '68px';
+    nav.style.left = '0';
+    nav.style.right = '0';
+    nav.style.background = '#FCFAF3';
+    nav.style.padding = '16px 24px';
+    nav.style.boxShadow = '0 10px 20px rgba(18,61,38,.1)';
+  });
+}
+
+// Close mobile menu after clicking a link
+document.querySelectorAll('.main-nav a').forEach(link => {
+  link.addEventListener('click', () => {
+    if (window.innerWidth <= 980) nav.style.display = 'none';
+  });
+});
+
+</script>
+</body>
+</html>
